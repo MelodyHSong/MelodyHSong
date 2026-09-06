@@ -71,9 +71,9 @@
 ▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀
 <h3> 「 ✦ Featured Projects ✦ 」 </h3>
 
-<h3>🌸 <a href="https://github.com/MelodyHSong/StellarNotes">StellarNotes</a> 🌸</h3>
+<h3>🌸 <a href="https://github.com/MelodyHSong/Stellar-Notes">Stellar-Notes</a> 🌸</h3>
 
-<a href="https://github.com/MelodyHSong/StellarNotes">
+<a href="https://github.com/MelodyHSong/Stellar-Notes">
   <img width="1516" height="911" alt="Screenshot 2026-09-04 231939" src="https://github.com/user-attachments/assets/c8c88696-ea97-415b-a11f-c20383e5bcbd" />
 
 <h3>🌸 <a href="https://github.com/MelodyHSong/Doki-Glass">Doki-Glass</a> 🌸</h3>
