@@ -2,7 +2,7 @@
 
 <code>+------------------------------------------+</code><br />
 <code>| [REC]  LEVEL 0 // THE LOBBY   00:00:00:00|</code><br />
-<code>| MONO-YELLOW // DAMP CARPET // 60Hz HUM   |</code><br />
+<code>|  MONO-YELLOW // DAMP CARPET // 60Hz HUM  |</code><br />
 <code>+------------------------------------------+</code>
 
 <br />
