@@ -64,10 +64,12 @@
 <table>
   <tr>
     <td width="300" align="center" valign="middle">
-      <img width="270" alt="Limina" src="https://github.com/user-attachments/assets/9fcbce06-389d-440c-986a-3fbc9ed85732" />
+      <a href="https://limina.papersaucer.com">
+        <img width="270" alt="Limina" src="https://github.com/user-attachments/assets/9fcbce06-389d-440c-986a-3fbc9ed85732" />
+      </a>
     </td>
     <td align="left" valign="top">
-      <h3>✦ LIMINA</h3>
+      <h3>✦ <a href="https://limina.papersaucer.com">LIMINA</a></h3>
       <p><em>Capture liminal reality. Develop analog masters.</em></p>
       <p>
         <strong>Offline WebGL camcorder &amp; Darkroom // 3D lab</strong>
@@ -83,6 +85,11 @@
         <kbd>RGBA16F</kbd>
         <kbd>.CUBE LUTs</kbd>
         <kbd>100% Offline</kbd>
+      </p>
+      <p>
+        <a href="https://limina.papersaucer.com">
+          <img src="https://img.shields.io/badge/Launch_LIMINA-limina.papersaucer.com-3F009C?style=for-the-badge&logo=webgl&logoColor=white" alt="Launch LIMINA" />
+        </a>
       </p>
     </td>
   </tr>
