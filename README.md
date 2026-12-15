@@ -163,30 +163,41 @@
 <code>+===[ LEVEL ARCHIVE // MAPPED ZONES ]===+</code>
 
 <h3>「 [#] FEATURED PROJECTS // LEVEL ARCHIVE [#] 」</h3>
+<p>
+  <sub><code>SELECT FEED TO INSPECT REPOSITORY // 3 ACTIVE MONITORS</code></sub>
+</p>
 
-<h3>[01] <a href="https://github.com/MelodyHSong/Stellar-Notes">LEVEL 01 // Stellar-Notes</a></h3>
-
-<a href="https://github.com/MelodyHSong/Stellar-Notes">
-  <img width="1516" height="911" alt="Stellar-Notes Preview" src="https://github.com/user-attachments/assets/c8c88696-ea97-415b-a11f-c20383e5bcbd" />
-</a>
-
-<br />
-<code>--- [ CORRIDOR 01-B ] ---</code>
-
-<h3>[02] <a href="https://github.com/MelodyHSong/Doki-Glass">LEVEL 02 // Doki-Glass</a></h3>
-
-<a href="https://github.com/MelodyHSong/Doki-Glass">
-  <img width="1919" height="1031" alt="Doki-Glass Preview" src="https://github.com/user-attachments/assets/7525767e-7aad-469f-9930-07597fc947da" />
-</a>
-
-<br />
-<code>--- [ CORRIDOR 02-C ] ---</code>
-
-<h3>[03] <a href="https://github.com/MelodyHSong/Bad-Apple-ASCII">LEVEL 03 // Bad Apple!!</a></h3>
-
-<a href="https://github.com/MelodyHSong/Bad-Apple-ASCII">
-  <img width="1919" height="1031" alt="Bad Apple ASCII Preview" src="https://github.com/user-attachments/assets/369e8a38-7f6b-4b2b-bde6-396a6d80a665" />
-</a>
+<table>
+  <tr>
+    <td width="275" align="center" valign="top">
+      <code>[ MON-01 // LEVEL 01 ]</code><br /><br />
+      <a href="https://github.com/MelodyHSong/Stellar-Notes">
+        <img width="255" alt="Stellar-Notes Preview" src="https://github.com/user-attachments/assets/c8c88696-ea97-415b-a11f-c20383e5bcbd" />
+      </a><br /><br />
+      <strong><a href="https://github.com/MelodyHSong/Stellar-Notes">Stellar-Notes</a></strong><br />
+      <sub><code>CORRIDOR 01-B</code></sub><br />
+      <a href="https://github.com/MelodyHSong/Stellar-Notes"><code>&gt;&gt; [ OPEN LOG ] &lt;&lt;</code></a>
+    </td>
+    <td width="275" align="center" valign="top">
+      <code>[ MON-02 // LEVEL 02 ]</code><br /><br />
+      <a href="https://github.com/MelodyHSong/Doki-Glass">
+        <img width="255" alt="Doki-Glass Preview" src="https://github.com/user-attachments/assets/7525767e-7aad-469f-9930-07597fc947da" />
+      </a><br /><br />
+      <strong><a href="https://github.com/MelodyHSong/Doki-Glass">Doki-Glass</a></strong><br />
+      <sub><code>CORRIDOR 02-C</code></sub><br />
+      <a href="https://github.com/MelodyHSong/Doki-Glass"><code>&gt;&gt; [ OPEN LOG ] &lt;&lt;</code></a>
+    </td>
+    <td width="275" align="center" valign="top">
+      <code>[ MON-03 // LEVEL 03 ]</code><br /><br />
+      <a href="https://github.com/MelodyHSong/Bad-Apple-ASCII">
+        <img width="255" alt="Bad Apple ASCII Preview" src="https://github.com/user-attachments/assets/369e8a38-7f6b-4b2b-bde6-396a6d80a665" />
+      </a><br /><br />
+      <strong><a href="https://github.com/MelodyHSong/Bad-Apple-ASCII">Bad Apple!!</a></strong><br />
+      <sub><code>CORRIDOR 03-D</code></sub><br />
+      <a href="https://github.com/MelodyHSong/Bad-Apple-ASCII"><code>&gt;&gt; [ OPEN LOG ] &lt;&lt;</code></a>
+    </td>
+  </tr>
+</table>
 
 <br /><br />
 
