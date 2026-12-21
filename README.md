@@ -11,7 +11,7 @@
 <br />
 <br />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3F009CD4&center=true&vCenter=true&multiline=true&repeat=false&width=435&height=125&lines=Hello%E2%80%94;I'm+Melody+H.+Song;%F0%96%A4%90+Welcome+%F0%96%A4%90)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=f5f491cc&center=true&vCenter=true&multiline=true&repeat=false&width=435&height=125&lines=Hello%E2%80%94;I'm+Melody+H.+Song;%F0%96%A4%90+Welcome+%F0%96%A4%90)](https://git.io/typing-svg)
 
 <p>
   <code>--//-- [ VHS TRACKING: AUTO ] --//--</code>
@@ -24,7 +24,7 @@
   <br/>
    <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3F009CD4&center=true&vCenter=true&repeat=false&width=435&lines=To+capture+the+impermanent%E2%80%94;forever.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=f5f491cc&center=true&vCenter=true&repeat=false&width=435&lines=To+capture+the+impermanent%E2%80%94;forever.)](https://git.io/typing-svg)
 
   <code>...... [ END OF BUFFER ] ......</code>
 </p>
